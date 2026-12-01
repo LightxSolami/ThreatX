@@ -4,9 +4,6 @@ import Link from "next/link";
 import { PumpFunCreatorMonitor } from "@/components/pumpfuntool/PumpFunCreatorMonitor";
 import { WalletTracker } from "@/components/WalletTracker";
 import { TelegramBotCard } from "@/components/telegram/TelegramBotCard";
-import { getPumpFunTokenLink } from "@/lib/pumpfun-token-link";
-
-const OFFICIAL_PUMPFUN_TOKEN_URL = "https://pump.fun/coin/H7WEmyFpcp73JcR3NtZoNMW2CpB2uV5jkfohNFVLpump";
 
 export const metadata: Metadata = {
   title: "THREATX | AI-Powered Solana Security",
@@ -15,10 +12,6 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const pumpFunTokenLink = getPumpFunTokenLink(
-    process.env.NEXT_PUBLIC_PUMPFUN_TOKEN_URL || OFFICIAL_PUMPFUN_TOKEN_URL
-  );
-
   return (
     <div className="min-h-screen bg-solana-dark text-white">
       <WalletTracker />
@@ -188,29 +181,8 @@ export default function HomePage() {
                 <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/40">
                   Token CA / mint
                 </p>
-                {pumpFunTokenLink ? (
-                  <p className="mt-1 break-all font-mono text-xs text-white/80">{pumpFunTokenLink.mint}</p>
-                ) : (
-                  <p className="mt-1 text-sm text-white/55">To be announced at launch</p>
-                )}
+                <p className="mt-1 text-sm text-white/55">To be announced at launch</p>
               </div>
-              {pumpFunTokenLink ? (
-                <a
-                  href={pumpFunTokenLink.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-solana-blue/20 bg-solana-blue/[0.07] px-4 py-2.5 text-sm font-semibold text-[#b8ecd1] transition hover:bg-solana-blue/[0.12]"
-                >
-                  Open token on Pump.fun <span aria-hidden="true">↗</span>
-                </a>
-              ) : (
-                <span
-                  aria-disabled="true"
-                  className="inline-flex cursor-not-allowed items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-white/35"
-                >
-                  Pump.fun link coming soon
-                </span>
-              )}
             </div>
           </div>
         </div>

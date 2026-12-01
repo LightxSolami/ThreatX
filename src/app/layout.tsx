@@ -118,36 +118,6 @@ export default function RootLayout({
                   >
                     <Github aria-hidden="true" className="h-5 w-5 text-white/80" />
                   </a>
-                  <a
-                    href="https://x.com/THREATXofficial"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Follow us on X"
-                    className="flex items-center justify-center w-9 h-9 rounded-lg bg-white/5 border border-white/10 transition-all hover:bg-white/10 hover:border-white/20"
-                  >
-                    <Image
-                      src="/icons/x.png"
-                      alt="X"
-                      width={24}
-                      height={24}
-                      className="w-5 h-5"
-                    />
-                  </a>
-                  <a
-                    href="https://t.me/threatxofficial"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Join our Telegram"
-                    className="flex items-center justify-center w-9 h-9 rounded-lg bg-white/5 border border-white/10 transition-all hover:bg-white/10 hover:border-white/20"
-                  >
-                    <Image
-                      src="/icons/tg.webp"
-                      alt="Telegram"
-                      width={24}
-                      height={24}
-                      className="w-5 h-5"
-                    />
-                  </a>
                 </div>
               </div>
               {footerGroups.map((group) => (
@@ -173,26 +143,6 @@ export default function RootLayout({
             <div className="flex flex-col gap-2 pt-5 text-xs leading-5 text-white/35 sm:flex-row sm:items-center sm:justify-between">
               <p>Automated wallet security assessments are informational and cannot guarantee safety.</p>
               <p>Public-chain data only · No wallet connection required to monitor</p>
-              <div className="flex items-center gap-4">
-                <a
-                  href="https://x.com/THREATXofficial"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-white/40 hover:text-white transition-colors"
-                  aria-label="X"
-                >
-                  <img src="/icons/x.png" alt="X" width={16} height={16} className="w-4 h-4" />
-                </a>
-                <a
-                  href="https://t.me/threatxofficial"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-white/40 hover:text-white transition-colors"
-                  aria-label="Telegram"
-                >
-                  <img src="/icons/tg.webp" alt="Telegram" width={16} height={16} className="w-4 h-4" />
-                </a>
-              </div>
             </div>
           </div>
         </footer>
